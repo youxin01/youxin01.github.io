@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  I am interested in <strong>agentic learning</strong>, <strong>agent evaluation</strong> (judging and scoring agent trajectories), and <strong>multimodal agents</strong>.
+  I am interested in <strong>agentic learning</strong>, <strong>agent evaluation</strong>, and <strong>multimodal agents</strong>.
 </p>
 
 <h1 id="news" class="section-title">News</h1>
