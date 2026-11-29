@@ -111,9 +111,9 @@
 <div class="intern-grid">
   <div class="intern-card">
     <div class="intern-card-top">
-      <span class="intern-logo intern-logo-text" aria-hidden="true">D</span>
+      <img class="intern-logo" src="images/logo-deepexi.webp" alt="DeepExi logo" width="40" height="40" loading="lazy" decoding="async">
       <div class="intern-org">
-        <div class="intern-company">DeepExi (滴普科技)</div>
+        <div class="intern-company"><a href="https://www.deepexi.com/" target="_blank" rel="noopener noreferrer">DeepExi (滴普科技)</a></div>
         <div class="intern-dept">Shenzhen Branch</div>
       </div>
     </div>
@@ -164,4 +164,6 @@
 <h1 id="teaching" class="section-title">Teaching Assistantships</h1>
 <ul class="modern-list teaching-list">
   <li><span class="modern-list-content">Advanced Natural Language Processing (Graduate)</span><span class="modern-list-date">Fall 2026</span></li>
+  <li><span class="modern-list-content">Operations Research and Optimization (Undergraduate)</span><span class="modern-list-date">Spring 2026</span></li>
+  <li><span class="modern-list-content">Discrete Mathematics and Its Applications (Undergraduate)</span><span class="modern-list-date">Fall 2025</span></li>
 </ul>
