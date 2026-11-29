@@ -137,6 +137,7 @@
 <h1 id="honors" class="section-title">Honors and Awards</h1>
 <ul class="modern-list dated-list">
   <li><span class="modern-list-date">2026</span><span class="modern-list-content"><strong>Graduate Academic Scholarship (Special Class)</strong>, SUSTech (Top 20%)</span></li>
+  <li><span class="modern-list-date">2024</span><span class="modern-list-content"><strong>HCIP-AI EI Developer</strong>, Huawei Certification</span></li>
   <li><span class="modern-list-date">2024</span><span class="modern-list-content"><strong>Second Class Merit Student Scholarship</strong>, SUSTech (Academic Year 2023-2024)</span></li>
   <li><span class="modern-list-date">2023</span><span class="modern-list-content"><strong>Second Class Prize</strong>, CCF Computational Economics: Bojin Quantitative Model Challenge</span></li>
 </ul>
