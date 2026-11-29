@@ -1,7 +1,7 @@
 <img class="profile-avatar" src="images/avatar.webp" alt="Youxin Zhu avatar" width="256" height="256" fetchpriority="high" decoding="async">
 <div>
   <h1 class="profile-name">Youxin Zhu (朱佑鑫)</h1>
-  <p class="profile-tagline"><span class="prompt">~$</span>m.sc. @ sustech · agentic learning · agentic judge<span class="cursor" aria-hidden="true"></span></p>
+  <p class="profile-tagline"><span class="prompt">~$</span>m.sc. @ sustech · agentic learning · agent evaluation · multimodal<span class="cursor" aria-hidden="true"></span></p>
   <div class="quick-links">
     <a class="quick-link" href="https://openreview.net/profile?id=~Youxin_Zhu1" target="_blank" rel="noopener noreferrer">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg>

@@ -9,18 +9,8 @@
 </p>
 
 <p>
-  My research focuses on <strong>agentic learning</strong> and <strong>agentic judges</strong>: helping large language model agents
-  learn from interaction, and building evaluators that can reliably tell them how well they are doing.
+  I am interested in <strong>agentic learning</strong>, <strong>agent evaluation</strong> (judging and scoring agent trajectories), and <strong>multimodal agents</strong>.
 </p>
-
-<ul class="modern-list" style="margin-top: 4px; margin-bottom: 8px;">
-  <li><strong>Agentic learning:</strong> how LLM agents improve through multi-step interaction with environments and tools, where feedback is sparse or delayed and credit is hard to assign.</li>
-  <li><strong>Agentic judges:</strong> how to build judges that act like agents themselves, gathering evidence and checking intermediate steps, so the feedback that drives agent learning can be trusted.</li>
-</ul>
-
-<div class="collab-callout">
-  I am always happy to chat about <strong>agentic learning</strong>, <strong>LLM-as-a-judge</strong>, and <strong>reasoning efficiency</strong>. Feel free to reach out!
-</div>
 
 <h1 id="news" class="section-title">News</h1>
 <ul class="modern-list dated-list">
@@ -77,16 +67,6 @@
           Code
         </a>
       </div>
-    </div>
-  </div>
-</div>
-
-<div class="paper-card no-image" data-author-rank="5" data-year="2023">
-  <div class="paper-content">
-    <div class="paper-title">A Causal Inference Method Based on Front-Door Criterion and Difference in Differences for Analyzing Traffic Conditions</div>
-    <div class="paper-authors">Yixuan Ding, Qianqian Wang, Zimo Qi, Liuxin Zhu, <strong>Youxin Zhu</strong>, Lizhuo Luo, Lili Yang</div>
-    <div class="paper-footer">
-      <div class="paper-meta"><span class="conf-badge">ICCBDAI 2023</span></div>
     </div>
   </div>
 </div>
