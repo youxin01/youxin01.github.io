@@ -81,6 +81,11 @@
   <div class="mini-card-status"></div>
 </div>
 <div class="mini-card">
+  <div class="mini-card-title">Output-Space LoRA Initialization Before Quantization for Fine-Tuning Quantized LLMs</div>
+  <div class="mini-card-authors">Boya Xiong<sup>*</sup>, <strong>Youxin Zhu<sup>*</sup></strong>, Fei Yu, Ma Shuguang, Zhaoqian Dai, Zeguan Xiao, Yun Chen, Guanhua Chen</div>
+  <div class="mini-card-status"></div>
+</div>
+<div class="mini-card">
   <div class="mini-card-title">Moving Targets, Evolving Judges: A Survey of Adaptive Reward Systems for Self-Evolving Agents</div>
   <div class="mini-card-authors">Peng Lai, Zhiwen Ruan, Yue Li, Jianjie Zheng, <strong>Youxin Zhu</strong>, Yun Chen, Guanhua Chen</div>
   <div class="mini-card-status"></div>

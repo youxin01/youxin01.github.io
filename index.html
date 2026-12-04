@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Youxin Zhu | M.Sc. @ SUSTech</title>
   <meta name="description" content="Youxin Zhu (朱佑鑫) — M.Sc. student at SUSTech working on agentic learning and agentic judges.">
+  <link rel="canonical" href="https://youxin01.github.io/">
+  <!-- Link previews (WeChat, Slack, X, etc.) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://youxin01.github.io/">
+  <meta property="og:title" content="Youxin Zhu (朱佑鑫) | M.Sc. @ SUSTech">
+  <meta property="og:description" content="M.Sc. student at SUSTech working on agentic learning, agent evaluation, and multimodal agents.">
+  <meta property="og:image" content="https://youxin01.github.io/images/og-avatar.jpg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" as="image" href="images/avatar.webp">
   <style>
@@ -2292,6 +2302,44 @@
     #news + .modern-list strong {
       color: var(--c-rose);
     }
+
+    /* Primary profile button (CV): filled ink green */
+    .quick-link.quick-link-primary,
+    .quick-link.quick-link-primary svg {
+      color: #ffffff;
+    }
+
+    .quick-link.quick-link-primary {
+      background: var(--c-ink-green);
+      border-color: var(--c-ink-green);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .quick-link.quick-link-primary:hover {
+      background: var(--c-forest);
+      border-color: var(--c-forest);
+    }
+
+    .quick-link[hidden] {
+      display: none;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 8px;
+      padding: 18px 0 28px;
+      border-top: 1px solid var(--line);
+      font-size: 0.85rem;
+      color: var(--muted-text);
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .site-footer {
+        padding: 16px var(--sec-px) 24px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2310,7 +2358,6 @@
         <a href="#about-me">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
-        <a href="#working-papers">Working Papers</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
         <a href="#honors">Honors</a>
@@ -2325,6 +2372,7 @@
     <main class="main-container">
       <header class="profile-header" id="profile-header"></header>
       <div id="main-content"></div>
+      <footer class="site-footer">© 2026 Youxin Zhu · Last updated: Dec 2026</footer>
     </main>
   </div>
 
@@ -2669,6 +2717,18 @@
       });
     }
 
+    // Show the CV button only once the PDF has been uploaded
+    async function revealCvLink() {
+      const link = document.querySelector(".cv-link");
+      if (!link) return;
+      try {
+        const response = await fetch(link.getAttribute("href"), { method: "HEAD" });
+        if (response.ok) link.hidden = false;
+      } catch (error) {
+        // keep it hidden
+      }
+    }
+
     async function loadMainContent() {
       await loadFragment(
         "content/main.md",
@@ -2681,6 +2741,7 @@
     (async () => {
       await Promise.all([loadProfile(), loadMainContent()]);
       wrapContentSections();
+      revealCvLink();
       initPaperToggle();
       initScrollReveal();
       initNavObserver();
