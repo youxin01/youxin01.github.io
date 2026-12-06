@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Youxin Zhu | M.Sc. @ SUSTech</title>
-  <meta name="description" content="Youxin Zhu (朱佑鑫) — M.Sc. student at SUSTech working on agentic learning and agentic judges.">
+  <meta name="description" content="Youxin Zhu (朱佑鑫) — M.Sc. student at SUSTech working on agentic learning, agent evaluation, and multimodal agents.">
   <link rel="canonical" href="https://youxin01.github.io/">
   <!-- Link previews (WeChat, Slack, X, etc.) -->
   <meta property="og:type" content="profile">
@@ -27,7 +27,7 @@
     }
 
     :root {
-      --font-body: "Times New Roman", Times, "Songti SC", SimSun, serif;
+      --font-body: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", SimSun, serif;
       --font-heading: var(--font-body);
       --font-display: var(--font-body);
       --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -2340,6 +2340,162 @@
         padding: 16px var(--sec-px) 24px;
       }
     }
+
+    /* ===== Subtle academic polish ===== */
+    .profile-avatar {
+      background: #ffffff;
+      border: 1px solid var(--line-strong);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+
+    .paper-authors strong,
+    .mini-card-authors strong {
+      color: var(--c-ink-green);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: rgba(47, 93, 58, 0.45);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 2.5px;
+    }
+
+    .paper-card {
+      align-items: center;
+    }
+
+    .paper-image-container {
+      flex: 0 0 210px;
+      min-height: 74px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      cursor: zoom-in;
+      transition: border-color 0.18s ease;
+    }
+
+    .paper-card:hover .paper-image-container {
+      border-color: var(--c-silver);
+    }
+
+    .paper-card:hover .paper-image-container img {
+      transform: none;
+    }
+
+    .paper-title a {
+      color: var(--primary-text);
+      text-decoration: none;
+    }
+
+    .paper-title a:hover {
+      color: var(--c-forest);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-border);
+      text-underline-offset: 2.5px;
+    }
+
+    .modern-list-date,
+    .exp-date {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.01em;
+      color: var(--c-gray-blue);
+    }
+
+    .dated-list li {
+      grid-template-columns: 68px minmax(0, 1fr);
+    }
+
+    .intern-logo {
+      width: 38px;
+      height: 38px;
+      padding: 4px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+
+    #news + .modern-list strong {
+      color: var(--primary-text);
+    }
+
+    #news + .modern-list strong.venue-highlight {
+      color: var(--c-rose);
+    }
+
+    .quick-link.is-copied,
+    .quick-link.is-copied:hover {
+      background: var(--c-mist-green);
+      border-color: var(--c-forest);
+      color: var(--c-ink-green);
+      transform: none;
+    }
+
+    .quick-link.is-copied svg,
+    .quick-link.is-copied:hover svg {
+      color: var(--c-ink-green);
+    }
+
+    /* Native figure lightbox */
+    .figure-lightbox {
+      padding: 0;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      max-width: min(92vw, 1040px);
+      max-height: 88vh;
+      overflow: visible;
+    }
+
+    .figure-lightbox::backdrop {
+      background: rgba(24, 26, 24, 0.72);
+      -webkit-backdrop-filter: blur(2px);
+      backdrop-filter: blur(2px);
+    }
+
+    .figure-lightbox img {
+      display: block;
+      max-width: min(92vw, 1040px);
+      max-height: 85vh;
+      width: auto;
+      height: auto;
+      background: #ffffff;
+      padding: 14px;
+      border-radius: 6px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
+      cursor: zoom-out;
+    }
+
+    @media (max-width: 768px) {
+      .nav-layout {
+        top: 0;
+        width: 100%;
+        margin-top: 0;
+      }
+
+      .nav-layout .site-nav {
+        padding: 4px 6px;
+        border-radius: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .paper-card {
+        align-items: flex-start;
+      }
+
+      .paper-image-container {
+        flex: none;
+        width: 100%;
+        min-height: 0;
+      }
+
+      .dated-list li {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2375,6 +2531,10 @@
       <footer class="site-footer">© 2026 Youxin Zhu · Last updated: Dec 2026</footer>
     </main>
   </div>
+
+  <dialog class="figure-lightbox" id="figure-lightbox" aria-label="Paper figure preview">
+    <img alt="">
+  </dialog>
 
   <script src="vendor/marked.min.js"></script>
   <script>
@@ -2486,7 +2646,11 @@
         const activeLinks = sectionMap.get(`#${id}`) || [];
         activeLinks.forEach((link) => {
           link.classList.add("active");
-          link.scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
+          const navScroller = link.closest(".nav-links");
+          if (navScroller && navScroller.scrollWidth > navScroller.clientWidth) {
+            const targetLeft = link.offsetLeft - (navScroller.clientWidth - link.offsetWidth) / 2;
+            navScroller.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+          }
         });
       };
 
@@ -2738,11 +2902,68 @@
       );
     }
 
+    function initFigureLightbox() {
+      const dialog = document.getElementById("figure-lightbox");
+      if (!dialog || typeof dialog.showModal !== "function") return;
+      const previewImg = dialog.querySelector("img");
+
+      document.querySelectorAll("#published-papers .paper-image-container").forEach((box) => {
+        const img = box.querySelector("img");
+        if (!img) return;
+        box.setAttribute("role", "button");
+        box.setAttribute("tabindex", "0");
+        box.setAttribute("aria-label", `Zoom figure: ${img.alt || "paper figure"}`);
+
+        const open = () => {
+          previewImg.src = img.currentSrc || img.src;
+          previewImg.alt = img.alt || "";
+          dialog.showModal();
+        };
+
+        box.addEventListener("click", open);
+        box.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            open();
+          }
+        });
+      });
+
+      dialog.addEventListener("click", () => dialog.close());
+    }
+
+    function initEmailCopy() {
+      const link = document.querySelector("[data-copy-email]");
+      if (!link || !navigator.clipboard) return;
+      const email = link.dataset.copyEmail;
+      const label = link.querySelector(".quick-link-label");
+      const defaultText = label ? label.textContent : "";
+      let resetTimer = null;
+
+      link.addEventListener("click", async (e) => {
+        try {
+          e.preventDefault();
+          await navigator.clipboard.writeText(email);
+          link.classList.add("is-copied");
+          if (label) label.textContent = "Copied!";
+          clearTimeout(resetTimer);
+          resetTimer = setTimeout(() => {
+            link.classList.remove("is-copied");
+            if (label) label.textContent = defaultText;
+          }, 1500);
+        } catch (err) {
+          window.location.href = link.href;
+        }
+      });
+    }
+
     (async () => {
       await Promise.all([loadProfile(), loadMainContent()]);
       wrapContentSections();
       revealCvLink();
+      initEmailCopy();
       initPaperToggle();
+      initFigureLightbox();
       initScrollReveal();
       initNavObserver();
     })();

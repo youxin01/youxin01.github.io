@@ -14,8 +14,8 @@
 
 <h1 id="news" class="section-title">News</h1>
 <ul class="modern-list dated-list">
-  <li><span class="modern-list-date">2026.11</span><span class="modern-list-content">🎉 Our survey <a href="https://arxiv.org/abs/2606.09032" target="_blank" rel="noopener noreferrer">Bridging the Agent-World Gap: A Survey of Text World Models for LLM-based Agents</a> accepted to <strong>IEEE Transactions on Systems, Man, and Cybernetics: Systems</strong> (JCR Q1). Congratulations to all coauthors!</span></li>
-  <li><span class="modern-list-date">2026.05</span><span class="modern-list-content">🎉 <a href="https://arxiv.org/abs/2601.22446" target="_blank" rel="noopener noreferrer">Anytime Safe PAC Efficient Reasoning</a> accepted to <strong>ICML 2026</strong>. Congratulations to all coauthors!</span></li>
+  <li><span class="modern-list-date">2026.11</span><span class="modern-list-content">🎉 Our survey <a href="https://arxiv.org/abs/2606.09032" target="_blank" rel="noopener noreferrer">Bridging the Agent-World Gap: A Survey of Text World Models for LLM-based Agents</a> accepted to <strong class="venue-highlight">IEEE Transactions on Systems, Man, and Cybernetics: Systems</strong> (JCR Q1). Congratulations to all coauthors!</span></li>
+  <li><span class="modern-list-date">2026.05</span><span class="modern-list-content">🎉 <a href="https://arxiv.org/abs/2601.22446" target="_blank" rel="noopener noreferrer">Anytime Safe PAC Efficient Reasoning</a> accepted to <strong class="venue-highlight">ICML 2026</strong>. Congratulations to all coauthors!</span></li>
   <li><span class="modern-list-date">2025.09</span><span class="modern-list-content">🎓 Started my Master's at <strong>SUSTech</strong>, advised by Prof. Guanhua Chen.</span></li>
 </ul>
 
@@ -32,7 +32,7 @@
 <div class="paper-card" data-selected="true" data-author-rank="3" data-year="2026">
   <div class="paper-image-container"><img src="images/twm_survey.webp" alt="Text World Model lifecycle figure" width="640" height="262" loading="lazy" decoding="async"></div>
   <div class="paper-content">
-    <div class="paper-title">Bridging the Agent-World Gap: A Survey of Text World Models for LLM-based Agents</div>
+    <div class="paper-title"><a href="https://arxiv.org/abs/2606.09032" target="_blank" rel="noopener noreferrer">Bridging the Agent-World Gap: A Survey of Text World Models for LLM-based Agents</a></div>
     <div class="paper-authors">Yixia Li, Hongru Wang<sup>*</sup>, Peng Lai<sup>*</sup>, Zhiwen Ruan<sup>*</sup>, He Zhu<sup>*</sup>, <strong>Youxin Zhu</strong>, Ganlong Zhao, Minda Hu, Yun Chen, Sibei Yang, Peng Li, Jeff Z. Pan, Jia Pan, Guanhua Chen, Yang Liu, Guanbin Li</div>
     <div class="paper-footer">
       <div class="paper-meta"><span class="conf-badge">IEEE TSMC: Systems</span><span class="jcr-badge">JCR Q1</span></div>
@@ -53,7 +53,7 @@
 <div class="paper-card" data-selected="true" data-author-rank="3" data-year="2026">
   <div class="paper-image-container"><img src="images/bpac.webp" alt="B-PAC anytime safety results figure" width="1280" height="310" loading="lazy" decoding="async"></div>
   <div class="paper-content">
-    <div class="paper-title">Anytime Safe PAC Efficient Reasoning</div>
+    <div class="paper-title"><a href="https://arxiv.org/abs/2601.22446" target="_blank" rel="noopener noreferrer">Anytime Safe PAC Efficient Reasoning</a></div>
     <div class="paper-authors">Chengyao Yu, Hao Zeng, <strong>Youxin Zhu</strong>, Jianguo Huang, Huajun Zeng, Bingyi Jing</div>
     <div class="paper-footer">
       <div class="paper-meta"><span class="conf-badge">ICML 2026</span><span class="ccf-badge">CCF-A</span></div>
