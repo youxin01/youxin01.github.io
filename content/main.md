@@ -9,8 +9,12 @@
 </p>
 
 <p>
-  I am interested in <strong>agentic learning</strong>, <strong>agent evaluation</strong>, and <strong>multimodal agents</strong>.
+  My research focuses on <strong>agentic learning</strong>, <strong>agent evaluation</strong>, and <strong>reward modeling</strong>—studying how LLM agents learn from environment interaction, and how reliable benchmarks, judges, and adaptive reward signals can guide self-evolving agents.
 </p>
+
+<div class="collab-callout">
+  I am open to <strong>research collaborations</strong>, <strong>research internships</strong>, and <strong>prospective Ph.D. opportunities</strong>. Feel free to reach out via <a href="mailto:12532246@mail.sustech.edu.cn">email</a>!
+</div>
 
 <h1 id="news" class="section-title">News</h1>
 <ul class="modern-list dated-list">
@@ -43,7 +47,7 @@
         </a>
         <a href="https://github.com/sustech-nlp/awesome-text-world-models" class="quick-link" target="_blank" rel="noopener noreferrer">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          Code
+          Project
         </a>
       </div>
     </div>
@@ -76,17 +80,22 @@
 <h2 id="working-papers" class="section-title subsection-title">Working Papers</h2>
 <div class="working-list">
 <div class="mini-card">
-  <div class="mini-card-title">StatABench: Dataset and Framework for Evaluating Statistical Analysis Capabilities of LLMs</div>
+  <div class="mini-card-title"><a href="https://arxiv.org/abs/2606.22977" target="_blank" rel="noopener noreferrer">StatABench: Dataset and Framework for Evaluating Statistical Analysis Capabilities of LLMs</a> <span class="wp-badge wp-badge-review">Under Review</span><a class="wp-badge wp-badge-link" href="https://arxiv.org/abs/2606.22977" target="_blank" rel="noopener noreferrer">arXiv</a></div>
   <div class="mini-card-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Yixuan Ding<sup>*</sup>, Peng Lai, Longyue Wang, Bingyi Jing, Guanhua Chen</div>
   <div class="mini-card-status"></div>
 </div>
 <div class="mini-card">
-  <div class="mini-card-title">Output-Space LoRA Initialization Before Quantization for Fine-Tuning Quantized LLMs</div>
+  <div class="mini-card-title">Output-Space LoRA Initialization Before Quantization for Fine-Tuning Quantized LLMs <span class="wp-badge wp-badge-review">Under Review</span></div>
   <div class="mini-card-authors">Boya Xiong<sup>*</sup>, <strong>Youxin Zhu<sup>*</sup></strong>, Fei Yu, Ma Shuguang, Zhaoqian Dai, Zeguan Xiao, Yun Chen, Guanhua Chen</div>
   <div class="mini-card-status"></div>
 </div>
 <div class="mini-card">
-  <div class="mini-card-title">Moving Targets, Evolving Judges: A Survey of Adaptive Reward Systems for Self-Evolving Agents</div>
+  <div class="mini-card-title">Traj-Bench: Benchmarking Pointwise Trajectory Evaluation for Multi-Turn Tool-Using Agents <span class="wp-badge wp-badge-prep">In Preparation</span></div>
+  <div class="mini-card-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Peng Lai<sup>*</sup>, Guanhua Chen</div>
+  <div class="mini-card-status"></div>
+</div>
+<div class="mini-card">
+  <div class="mini-card-title">Moving Targets, Evolving Judges: A Survey of Adaptive Reward Systems for Self-Evolving Agents <span class="wp-badge wp-badge-prep">In Preparation</span></div>
   <div class="mini-card-authors">Peng Lai, Zhiwen Ruan, Yue Li, Jianjie Zheng, <strong>Youxin Zhu</strong>, Yun Chen, Guanhua Chen</div>
   <div class="mini-card-status"></div>
 </div>

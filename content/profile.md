@@ -1,7 +1,8 @@
 <img class="profile-avatar" src="images/avatar.webp" alt="Youxin Zhu avatar" width="256" height="256" fetchpriority="high" decoding="async">
 <div>
-  <h1 class="profile-name">Youxin Zhu (朱佑鑫)</h1>
-  <p class="profile-tagline"><span class="prompt">~$</span>m.sc. @ sustech · agentic learning · agent evaluation · multimodal<span class="cursor" aria-hidden="true"></span></p>
+  <h1 class="profile-name">Youxin Zhu <span class="profile-name-cn">(朱佑鑫)</span></h1>
+  <p class="profile-affiliation">M.Sc. Student in Statistics &amp; Data Science · SUSTech</p>
+  <p class="profile-tagline"><span class="prompt">~$</span>agentic learning · agent evaluation · reward modeling<span class="cursor" aria-hidden="true"></span></p>
   <div class="quick-links">
     <!-- CV button: stays hidden until files/Youxin_Zhu_CV.pdf exists -->
     <a class="quick-link quick-link-primary cv-link" href="files/Youxin_Zhu_CV.pdf" target="_blank" rel="noopener" hidden>

@@ -4,20 +4,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Youxin Zhu | M.Sc. @ SUSTech</title>
-  <meta name="description" content="Youxin Zhu (朱佑鑫) — M.Sc. student at SUSTech working on agentic learning, agent evaluation, and multimodal agents.">
+  <meta name="description" content="Youxin Zhu (朱佑鑫) — M.Sc. student at SUSTech working on agentic learning, agent evaluation, and reward modeling.">
   <link rel="canonical" href="https://youxin01.github.io/">
   <!-- Link previews (WeChat, Slack, X, etc.) -->
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://youxin01.github.io/">
   <meta property="og:title" content="Youxin Zhu (朱佑鑫) | M.Sc. @ SUSTech">
-  <meta property="og:description" content="M.Sc. student at SUSTech working on agentic learning, agent evaluation, and multimodal agents.">
+  <meta property="og:description" content="M.Sc. student at SUSTech working on agentic learning, agent evaluation, and reward modeling.">
   <meta property="og:image" content="https://youxin01.github.io/images/og-avatar.jpg">
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="512">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" as="image" href="images/avatar.webp">
+  <link rel="preload" as="font" type="font/woff2" href="vendor/fonts/source-serif-4-latin-wght-normal.woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Source Serif 4";
+      font-style: normal;
+      font-weight: 200 900;
+      font-display: swap;
+      src: url("vendor/fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");
+    }
+
+    @font-face {
+      font-family: "Source Serif 4";
+      font-style: italic;
+      font-weight: 200 900;
+      font-display: swap;
+      src: url("vendor/fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");
+    }
+
     @font-face {
       font-family: "JetBrains Mono";
       font-style: normal;
@@ -27,45 +44,45 @@
     }
 
     :root {
-      --font-body: "Times New Roman", Times, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", SimSun, serif;
+      --font-body: "Source Serif 4", "Charter", "Iowan Old Style", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
       --font-heading: var(--font-body);
       --font-display: var(--font-body);
       --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --line: #e6e6e1;
+      --line: #e5e5df;
       --sec-px: 30px;
-      --line-strong: #c9cac5;
-      --primary-text: #1e201d;
-      --secondary-text: #3c3f3c;
-      --muted-text: #8a8f93;
-      --accent-color: #2f5d3a;
-      --accent-hover: #1f3d2b;
-      --accent-bg: #e9f0ea;
+      --line-strong: #c8c9c3;
+      --primary-text: #1c201d;
+      --secondary-text: #343835;
+      --muted-text: #727974;
+      --accent-color: #2b5738;
+      --accent-hover: #1d3b2a;
+      --accent-bg: #ecf2ed;
       --accent-border: #c5d6c8;
-      --accent-rgb: 47, 93, 58;
-      --band-tint: 233, 240, 234;
+      --accent-rgb: 43, 87, 56;
+      --band-tint: 236, 242, 237;
       --bg-top: #faf9f5;
-      --link-color: #1f3d2b;
-      --border-color: #c9cac5;
-      --border-light: #e6e6e1;
+      --link-color: #1d3b2a;
+      --border-color: #c8c9c3;
+      --border-light: #e5e5df;
       --bg-page: #faf9f5;
       --card-bg: #ffffff;
       --inset-bg: #ffffff;
       --card-inner-bg: #ffffff;
       --callout-bg: #faf9f5;
-      --callout-border: #e6e6e1;
-      --callout-text: #3c3f3c;
-      --max-width: 900px;
+      --callout-border: #e5e5df;
+      --callout-text: #343835;
+      --max-width: 830px;
       /* Palette */
-      --c-ink-green: #1f3d2b;
-      --c-forest: #2f5d3a;
-      --c-mist-green: #e9f0ea;
-      --c-bright-green: #3fa35a;
-      --c-lime: #d4e85a;
+      --c-ink-green: #1d3b2a;
+      --c-forest: #2b5738;
+      --c-mist-green: #ecf2ed;
+      --c-bright-green: #2b5738;
+      --c-lime: #dceadf;
       --c-warm-white: #faf9f5;
-      --c-silver: #c9cac5;
-      --c-gray-blue: #6b7c8c;
-      --c-slate: #3b4a57;
-      --c-rose: #b8325a;
+      --c-silver: #c8c9c3;
+      --c-gray-blue: #617068;
+      --c-slate: #3b4a43;
+      --c-rose: #7f2430;
     }
 
     * {
@@ -2342,10 +2359,86 @@
     }
 
     /* ===== Subtle academic polish ===== */
+    body {
+      font-size: 16px;
+      line-height: 1.65;
+      font-optical-sizing: auto;
+    }
+
+    .profile-header {
+      padding: 30px 0 22px;
+      gap: 26px;
+    }
+
     .profile-avatar {
+      width: 112px;
+      height: 112px;
       background: #ffffff;
       border: 1px solid var(--line-strong);
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+
+    .profile-name {
+      font-size: 1.92rem;
+      letter-spacing: -0.015em;
+      line-height: 1.18;
+    }
+
+    .profile-name-cn {
+      font-weight: 500;
+      font-size: 0.84em;
+      color: var(--secondary-text);
+      letter-spacing: 0.02em;
+    }
+
+    .profile-affiliation {
+      margin: 6px 0 3px;
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--secondary-text);
+      line-height: 1.4;
+    }
+
+    .profile-tagline {
+      margin: 3px 0 0;
+      font-size: 0.78rem;
+    }
+
+    .profile-tagline .cursor {
+      opacity: 0.72;
+    }
+
+    .quick-links {
+      margin-top: 12px;
+    }
+
+    .content-section,
+    .research-blog-section {
+      padding: 0 0 24px;
+    }
+
+    .content-section > h1.section-title,
+    .research-blog-section > .section-title:first-child {
+      margin: 8px 0 14px;
+      padding: 0 0 6px;
+      font-size: 1.26rem;
+      letter-spacing: -0.008em;
+    }
+
+    .content-section p {
+      margin: 0 0 10px;
+    }
+
+    .collab-callout {
+      margin-top: 12px;
+      padding: 3px 0 3px 14px;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: var(--secondary-text);
+    }
+
+    .paper-toggle[hidden] {
+      display: none;
     }
 
     .paper-authors strong,
@@ -2353,13 +2446,133 @@
       color: var(--c-ink-green);
       font-weight: 700;
       text-decoration: underline;
-      text-decoration-color: rgba(47, 93, 58, 0.45);
+      text-decoration-color: rgba(43, 87, 56, 0.45);
       text-decoration-thickness: 1.5px;
       text-underline-offset: 2.5px;
     }
 
     .paper-card {
       align-items: center;
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    #published-papers .paper-card:last-child {
+      border-bottom: none;
+    }
+
+    .conf-badge,
+    .conf-badge:hover {
+      font-size: 0.94rem;
+      color: var(--c-rose);
+    }
+
+    .ccf-badge,
+    .jcr-badge,
+    .ccf-badge:hover,
+    .jcr-badge:hover {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 1px 6px;
+      background: var(--c-mist-green);
+      border: 1px solid var(--accent-border);
+      color: var(--c-ink-green);
+      border-radius: 3px;
+    }
+
+    .subsection-title {
+      margin-top: 18px;
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .working-list {
+      counter-reset: wp;
+      gap: 6px;
+    }
+
+    .working-list .mini-card {
+      counter-increment: wp;
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      column-gap: 6px;
+      align-items: baseline;
+      padding: 7px 12px;
+    }
+
+    .working-list .mini-card::before {
+      display: block;
+      position: static;
+      width: auto;
+      height: auto;
+      background: none;
+      transform: none;
+      content: "[W" counter(wp) "]";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--c-gray-blue);
+      grid-column: 1;
+      grid-row: 1 / span 2;
+    }
+
+    .working-list .mini-card-title,
+    .working-list .mini-card-authors,
+    .working-list .mini-card-status {
+      grid-column: 2;
+    }
+
+    .wp-badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      font-weight: 600;
+      line-height: 1.45;
+      vertical-align: 1px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    .wp-badge-review {
+      color: var(--c-ink-green);
+      background: var(--c-mist-green);
+      border: 1px solid var(--accent-border);
+    }
+
+    .wp-badge-prep {
+      color: var(--muted-text);
+      background: #f2f1ec;
+      border: 1px solid #deddd6;
+    }
+
+    .mini-card-title a {
+      color: var(--primary-text);
+      text-decoration: none;
+    }
+
+    .mini-card-title a:hover {
+      color: var(--c-forest);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-border);
+      text-underline-offset: 2.5px;
+    }
+
+    a.wp-badge-link {
+      color: var(--secondary-text);
+      background: #ffffff;
+      border: 1px solid var(--c-silver);
+      text-decoration: none;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    a.wp-badge-link:hover {
+      background: var(--c-ink-green);
+      border-color: var(--c-ink-green);
+      color: #ffffff;
+      text-decoration: none;
     }
 
     .paper-image-container {
@@ -2795,6 +3008,13 @@
       const container = document.getElementById("published-papers");
       const buttons = Array.from(document.querySelectorAll(".paper-toggle-btn"));
       if (!container || buttons.length === 0) return;
+
+      const allCards = container.querySelectorAll(".paper-card");
+      const selectedCards = container.querySelectorAll('.paper-card[data-selected="true"]');
+      const toggleWrap = document.querySelector(".paper-toggle");
+      if (toggleWrap) {
+        toggleWrap.hidden = allCards.length === selectedCards.length;
+      }
 
       const setFilter = (filter, updateHash = true) => {
         const isSelectedOnly = filter === "selected";
