@@ -2,11 +2,10 @@
 <div>
   <h1 class="profile-name">Youxin Zhu <span class="profile-name-cn">(朱佑鑫)</span></h1>
   <p class="profile-affiliation">M.Sc. Student in Statistics &amp; Data Science · SUSTech</p>
-  <p class="profile-tagline"><span class="prompt">~$</span>agentic learning · agent evaluation · reward modeling<span class="cursor" aria-hidden="true"></span></p>
+  <p class="profile-tagline"><span class="prompt">~$</span>agent evaluation · agentic learning · process reward modeling<span class="cursor" aria-hidden="true"></span></p>
   <div class="quick-links">
-    <!-- CV button: stays hidden until files/Youxin_Zhu_CV.pdf exists -->
-    <a class="quick-link quick-link-primary cv-link" href="files/Youxin_Zhu_CV.pdf" target="_blank" rel="noopener" hidden>
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+    <a class="quick-link quick-link-primary cv-link" href="cv/">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
       CV
     </a>
     <a class="quick-link" href="https://scholar.google.com/citations?user=bBUKiZIAAAAJ" target="_blank" rel="noopener noreferrer">

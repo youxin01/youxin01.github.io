@@ -9,11 +9,11 @@
 </p>
 
 <p>
-  My research focuses on <strong>agentic learning</strong>, <strong>agent evaluation</strong>, and <strong>reward modeling</strong>—studying how LLM agents learn from environment interaction, and how reliable benchmarks, judges, and adaptive reward signals can guide self-evolving agents.
+  My research focuses on <strong>agent evaluation</strong> and <strong>agentic learning</strong>—building verifiable trajectory-level benchmarks for multi-turn tool-using agents, and developing process reward modeling and fine-grained credit assignment under sparse, delayed feedback.
 </p>
 
 <div class="collab-callout">
-  I am open to <strong>research collaborations</strong>, <strong>research internships</strong>, and <strong>prospective Ph.D. opportunities</strong>. Feel free to reach out via <a href="mailto:12532246@mail.sustech.edu.cn">email</a>!
+  I am open to <strong>research collaborations</strong> and <strong>research internships</strong>. Feel free to reach out via <a href="mailto:12532246@mail.sustech.edu.cn">email</a>!
 </div>
 
 <h1 id="news" class="section-title">News</h1>
@@ -86,17 +86,17 @@
 </div>
 <div class="mini-card">
   <div class="mini-card-title">Output-Space LoRA Initialization Before Quantization for Fine-Tuning Quantized LLMs <span class="wp-badge wp-badge-review">Under Review</span></div>
-  <div class="mini-card-authors">Boya Xiong<sup>*</sup>, <strong>Youxin Zhu<sup>*</sup></strong>, Fei Yu, Ma Shuguang, Zhaoqian Dai, Zeguan Xiao, Yun Chen, Guanhua Chen</div>
+  <div class="mini-card-authors">Boya Xiong<sup>*</sup>, <strong>Youxin Zhu<sup>*</sup></strong>, Fei Yu, Shuguang Ma, Zhaoqian Dai, Zeguan Xiao, Yun Chen, Guanhua Chen</div>
   <div class="mini-card-status"></div>
 </div>
 <div class="mini-card">
-  <div class="mini-card-title">Traj-Bench: Benchmarking Pointwise Trajectory Evaluation for Multi-Turn Tool-Using Agents <span class="wp-badge wp-badge-prep">In Preparation</span></div>
+  <div class="mini-card-title">TrajRewardBench: Do Models Know a Good Agent Trajectory When They See One? <span class="wp-badge wp-badge-prep">Working Paper</span></div>
   <div class="mini-card-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Peng Lai<sup>*</sup>, Guanhua Chen</div>
   <div class="mini-card-status"></div>
 </div>
 <div class="mini-card">
-  <div class="mini-card-title">Moving Targets, Evolving Judges: A Survey of Adaptive Reward Systems for Self-Evolving Agents <span class="wp-badge wp-badge-prep">In Preparation</span></div>
-  <div class="mini-card-authors">Peng Lai, Zhiwen Ruan, Yue Li, Jianjie Zheng, <strong>Youxin Zhu</strong>, Yun Chen, Guanhua Chen</div>
+  <div class="mini-card-title">From Reward Models to Reward Systems for Evolving LLM Agents <span class="wp-badge wp-badge-prep">Working Paper</span></div>
+  <div class="mini-card-authors">Peng Lai, <strong>Youxin Zhu</strong>, Jianjie Zheng, Zhiwen Ruan, Lei Yang, Yun Chen, Yichao Du, Longyue Wang, Zeming Liu, Jian Yang, Guanbin Li, Ming Zhou, Yang Liu, Guanhua Chen</div>
   <div class="mini-card-status"></div>
 </div>
 </div>
@@ -125,12 +125,12 @@
       <img class="intern-logo" src="images/logo-sustech.webp" alt="Southern University of Science and Technology logo" width="40" height="40" loading="lazy" decoding="async">
       <div class="intern-org">
         <div class="intern-company">Southern University of Science and Technology</div>
-        <div class="intern-dept">Department of Statistics and Data Science. Advised by Prof. Guanhua Chen.</div>
+        <div class="intern-dept">Department of Statistics and Data Science · Advised by Prof. Guanhua Chen</div>
       </div>
     </div>
     <div class="intern-card-meta">
-      <span class="intern-role">M.Sc. Student</span>
-      <span class="exp-date">2025 - Present</span>
+      <span class="intern-role">M.Sc. in Mathematics</span>
+      <span class="exp-date">2025.09 - 2028.06 (Expected)</span>
     </div>
   </div>
   <div class="intern-card">
@@ -138,12 +138,12 @@
       <img class="intern-logo" src="images/logo-sustech.webp" alt="Southern University of Science and Technology logo" width="40" height="40" loading="lazy" decoding="async">
       <div class="intern-org">
         <div class="intern-company">Southern University of Science and Technology</div>
-        <div class="intern-dept">Data Science and Big Data Technology</div>
+        <div class="intern-dept">Data Science and Big Data Technology · GPA: 3.71 / 4.0</div>
       </div>
     </div>
     <div class="intern-card-meta">
       <span class="intern-role">B.Sc.</span>
-      <span class="exp-date">2021 - 2025</span>
+      <span class="exp-date">2021.09 - 2025.06</span>
     </div>
   </div>
 </div>
@@ -153,7 +153,7 @@
   <li><span class="modern-list-date">2026</span><span class="modern-list-content"><strong>Graduate Academic Scholarship (Special Class)</strong>, SUSTech (Top 20%)</span></li>
   <li><span class="modern-list-date">2024</span><span class="modern-list-content"><strong>HCIP-AI EI Developer</strong>, Huawei Certification</span></li>
   <li><span class="modern-list-date">2024</span><span class="modern-list-content"><strong>Second Class Merit Student Scholarship</strong>, SUSTech (Academic Year 2023-2024)</span></li>
-  <li><span class="modern-list-date">2023</span><span class="modern-list-content"><strong>Second Class Prize</strong>, CCF Computational Economics: Bojin Quantitative Model Challenge</span></li>
+  <li><span class="modern-list-date">2023</span><span class="modern-list-content"><strong>Second Prize</strong>, CCF Computational Economics: Bojin Quantitative Model Challenge (7th Nationwide, Team Lead)</span></li>
 </ul>
 
 <h1 id="teaching" class="section-title">Teaching Assistantships</h1>
