@@ -1,7 +1,7 @@
 <section id="about" class="content-block">
 <h2 class="section-title first-section-title">About</h2>
 <p class="intro-para">
-  Hi! I am a Master's student in the Department of Statistics and Data Science at <strong>Southern University of Science and Technology (SUSTech)</strong>, advised by Prof. <a href="https://ghchen.me/" target="_blank" rel="noopener noreferrer">Guanhua Chen</a>. Previously, I received my B.Sc. in Data Science and Big Data Technology from SUSTech in 2025, and interned at <strong>DeepExi</strong> as an LLM development engineer.
+  Hi! I am a Master's student in the Department of Statistics and Data Science at <strong>Southern University of Science and Technology (SUSTech)</strong>, advised by Prof. <a href="https://ghchen.me/" target="_blank" rel="noopener noreferrer">Guanhua Chen</a>. Previously, I received my B.Sc. in Data Science and Big Data Technology from SUSTech in 2025.
 </p>
 <div class="focus-grid">
   <div class="focus-card">
