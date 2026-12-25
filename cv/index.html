@@ -4,985 +4,290 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV — Youxin Zhu (朱佑鑫)</title>
-  <meta name="description" content="Curriculum Vitae of Youxin Zhu (朱佑鑫) — M.Sc. Student at SUSTech working on Agent Evaluation and Agentic Learning.">
+  <meta name="description" content="Curriculum Vitae (PDF) of Youxin Zhu (朱佑鑫), SUSTech.">
   <link rel="canonical" href="https://youxin01.github.io/cv/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="preload" as="font" type="font/woff2" href="../vendor/fonts/source-serif-4-latin-wght-normal.woff2" crossorigin>
   <style>
     @font-face {
-      font-family: "Source Serif 4";
+      font-family: "Source Sans 3";
       font-style: normal;
       font-weight: 200 900;
       font-display: swap;
-      src: url("../vendor/fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");
-    }
-
-    @font-face {
-      font-family: "Source Serif 4";
-      font-style: italic;
-      font-weight: 200 900;
-      font-display: swap;
-      src: url("../vendor/fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");
-    }
-
-    @font-face {
-      font-family: "JetBrains Mono";
-      font-style: normal;
-      font-weight: 100 800;
-      font-display: swap;
-      src: url("../vendor/fonts/jetbrains-mono-latin-wght.woff2") format("woff2");
+      src: url("../vendor/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
     }
 
     :root {
-      --font-body: "Source Serif 4", "Charter", "Iowan Old Style", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
-      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --bg-page: #faf9f5;
-      --primary-text: #1c201d;
-      --secondary-text: #343835;
-      --muted-text: #727974;
-      --line: #e5e5df;
-      --line-strong: #c8c9c3;
-      --c-ink-green: #1d3b2a;
-      --c-forest: #2b5738;
-      --c-mist-green: #ecf2ed;
-      --accent-border: #c5d6c8;
-      --c-gray-blue: #617068;
-      --c-rose: #7f2430;
-      --max-width: 830px;
+      --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      --bg: #f4f5f7;
+      --text-primary: #111827;
+      --text-muted: #6b7280;
+      --accent: #1a4f8b;
+      --accent-hover: #0f3562;
+      --border: #e2e5ea;
     }
 
     * {
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
+    html, body {
       margin: 0;
       padding: 0;
-      font-family: var(--font-body);
-      font-size: 15.5px;
-      line-height: 1.65;
-      color: var(--secondary-text);
-      background: var(--bg-page);
+      height: 100%;
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
       -webkit-font-smoothing: antialiased;
-      font-optical-sizing: auto;
-      min-height: 100vh;
     }
 
-    ::selection {
-      background: #dceadf;
-      color: var(--primary-text);
-    }
-
-    a {
-      color: var(--c-ink-green);
-      text-decoration: underline;
-      text-decoration-color: var(--accent-border);
-      text-decoration-thickness: 1px;
-      text-underline-offset: 2px;
-      transition: color 0.15s ease, text-decoration-color 0.15s ease;
-    }
-
-    a:hover {
-      color: var(--c-forest);
-      text-decoration-color: var(--c-forest);
-    }
-
-    /* Sticky minimalist top bar */
-    .cv-nav-wrap {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      width: min(calc(100% - 24px), var(--max-width));
-      margin: 0 auto;
-    }
-
-    .cv-nav {
+    .viewer-shell {
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      min-height: 50px;
-      padding: 6px 2px;
-      background: rgba(250, 249, 245, 0.94);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
+      height: 100vh;
+      padding: 10px 14px 14px;
+      gap: 10px;
     }
 
-    .cv-back {
+    /* Compact centered pill — no full-width status bar */
+    .control-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--primary-text);
+      gap: 12px;
+      padding: 5px 16px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+      font-size: 0.88rem;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--text-primary);
+      font-weight: 500;
       text-decoration: none;
       white-space: nowrap;
+      transition: color 0.15s ease;
     }
 
-    .cv-back svg {
-      color: var(--c-forest);
-      transition: transform 0.18s ease;
+    .pill-link:hover {
+      color: var(--accent);
     }
 
-    .cv-back:hover {
-      color: var(--c-forest);
-      text-decoration: none;
+    .pill-link-accent {
+      color: var(--accent);
+      font-weight: 600;
     }
 
-    .cv-back:hover svg {
-      transform: translateX(-2px);
+    .pill-link-accent:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
-    .cv-controls {
-      display: flex;
-      align-items: center;
-      gap: 14px;
+    .divider {
+      width: 1px;
+      height: 14px;
+      background: var(--border);
+      flex-shrink: 0;
     }
 
-    .lang-switch {
+    .lang-toggle {
       display: inline-flex;
       align-items: center;
+      gap: 2px;
     }
 
     .lang-btn {
       border: none;
-      background: none;
-      padding: 2px 3px;
+      background: transparent;
+      padding: 2px 8px;
+      border-radius: 999px;
       font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 400;
-      color: var(--muted-text);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
       cursor: pointer;
-      transition: color 0.15s ease;
-    }
-
-    .lang-btn + .lang-btn::before {
-      content: "/";
-      margin: 0 7px 0 4px;
-      color: var(--line-strong);
-      font-weight: 400;
+      transition: background 0.15s ease, color 0.15s ease;
     }
 
     .lang-btn:hover:not(.is-active) {
-      color: var(--primary-text);
+      color: var(--text-primary);
     }
 
     .lang-btn.is-active {
-      color: var(--c-ink-green);
+      background: #eef3f9;
+      color: var(--accent);
       font-weight: 700;
     }
 
-    .btn-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 3px 11px;
-      border-radius: 4px;
-      border: 1px solid var(--line-strong);
+    /* Centered PDF sheet */
+    .pdf-stage {
+      width: 100%;
+      max-width: 920px;
+      flex: 1;
+      min-height: 0;
       background: #ffffff;
-      color: var(--secondary-text);
-      font-size: 0.83rem;
-      font-weight: 500;
-      line-height: 1.5;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .btn-link svg {
-      flex-shrink: 0;
-    }
-
-    .btn-link:hover {
-      background: var(--c-ink-green);
-      border-color: var(--c-ink-green);
-      color: #ffffff;
-      text-decoration: none;
-    }
-
-    .btn-link-primary {
-      background: var(--c-ink-green);
-      border-color: var(--c-ink-green);
-      color: #ffffff;
-      font-weight: 600;
-    }
-
-    .btn-link-primary:hover {
-      background: var(--c-forest);
-      border-color: var(--c-forest);
-      color: #ffffff;
-    }
-
-    .btn-link.is-copied,
-    .btn-link.is-copied:hover {
-      background: var(--c-mist-green);
-      border-color: var(--c-forest);
-      color: var(--c-ink-green);
-    }
-
-    /* Main sheet */
-    .cv-container {
-      width: min(calc(100% - 24px), var(--max-width));
-      margin: 0 auto 48px;
-      padding-top: 26px;
-    }
-
-    .cv-view[hidden] {
-      display: none;
-    }
-
-    /* CV Header */
-    .cv-header {
-      padding-bottom: 18px;
-      margin-bottom: 6px;
-    }
-
-    .cv-name {
-      margin: 0;
-      font-size: 1.95rem;
-      font-weight: 700;
-      color: var(--primary-text);
-      letter-spacing: -0.015em;
-      line-height: 1.2;
-    }
-
-    .cv-name-sub {
-      font-weight: 500;
-      font-size: 0.82em;
-      color: var(--secondary-text);
-      margin-left: 6px;
-      letter-spacing: 0.02em;
-    }
-
-    .cv-subtitle {
-      margin: 6px 0 12px;
-      font-size: 0.96rem;
-      color: var(--secondary-text);
-    }
-
-    .cv-links {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
     }
 
-    /* Sections */
-    .cv-section {
-      padding-bottom: 20px;
+    .pdf-object {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
     }
 
-    .cv-section-title {
-      position: relative;
-      margin: 10px 0 14px;
-      padding: 0 0 6px;
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--primary-text);
-      border-bottom: 1px solid var(--line);
-      letter-spacing: -0.006em;
-    }
-
-    .cv-section-title::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -1px;
-      width: 38px;
-      height: 2px;
-      background: var(--c-forest);
-    }
-
-    /* Education rows */
-    .edu-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .edu-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .edu-main {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
-
-    .edu-logo {
-      width: 38px;
-      height: 38px;
-      padding: 4px;
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 6px;
-      object-fit: contain;
-      flex-shrink: 0;
-    }
-
-    .edu-school {
-      font-weight: 700;
-      color: var(--primary-text);
-      font-size: 0.98rem;
-      line-height: 1.35;
-    }
-
-    .edu-detail {
-      font-size: 0.88rem;
-      color: var(--muted-text);
-      line-height: 1.45;
-    }
-
-    .edu-meta {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      text-align: right;
-      flex-shrink: 0;
-    }
-
-    .edu-extra {
-      font-size: 0.88rem;
-      color: var(--secondary-text);
-      font-weight: 500;
-    }
-
-    .mono-date {
-      font-family: var(--font-mono);
-      font-size: 0.77rem;
-      font-variant-numeric: tabular-nums;
-      letter-spacing: -0.01em;
-      color: var(--c-gray-blue);
-      white-space: nowrap;
-    }
-
-    /* Clean academic bullet lists */
-    .cv-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .cv-list li {
-      position: relative;
-      padding-left: 16px;
-      margin-bottom: 6px;
-      line-height: 1.62;
-    }
-
-    .cv-list li:last-child {
-      margin-bottom: 0;
-    }
-
-    .cv-list li::before {
-      content: "";
-      position: absolute;
-      left: 2px;
-      top: 0.66em;
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: var(--c-forest);
-      opacity: 0.8;
-    }
-
-    .cv-list strong {
-      color: var(--primary-text);
-    }
-
-    /* Selected Manuscripts */
-    .pub-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .pub-item {
-      display: grid;
-      grid-template-columns: 32px minmax(0, 1fr);
-      column-gap: 6px;
-      align-items: baseline;
-    }
-
-    .pub-idx {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      font-variant-numeric: tabular-nums;
-      color: var(--c-gray-blue);
-    }
-
-    .pub-title {
-      font-weight: 700;
-      color: var(--primary-text);
-      line-height: 1.45;
-      font-size: 0.96rem;
-    }
-
-    .pub-title a {
-      color: var(--primary-text);
-      text-decoration: none;
-    }
-
-    .pub-title a:hover {
-      color: var(--c-forest);
-      text-decoration: underline;
-      text-decoration-color: var(--accent-border);
-    }
-
-    .pub-authors {
-      margin-top: 2px;
-      font-size: 0.86rem;
-      color: var(--muted-text);
-      line-height: 1.5;
-    }
-
-    .pub-authors strong {
-      color: var(--c-ink-green);
-      font-weight: 700;
-      text-decoration: underline;
-      text-decoration-color: rgba(43, 87, 56, 0.45);
-      text-decoration-thickness: 1.5px;
-      text-underline-offset: 2.5px;
-    }
-
-    .pub-authors sup {
-      line-height: 0;
-    }
-
-    .tag {
-      display: inline-block;
-      margin-left: 6px;
-      padding: 1px 6px;
-      font-family: var(--font-mono);
-      font-size: 0.69rem;
-      font-weight: 600;
-      line-height: 1.45;
-      vertical-align: 1px;
-      border-radius: 3px;
-      white-space: nowrap;
-    }
-
-    .tag-review {
-      color: var(--c-ink-green);
-      background: var(--c-mist-green);
-      border: 1px solid var(--accent-border);
-    }
-
-    .tag-prep {
-      color: var(--muted-text);
-      background: #f2f1ec;
-      border: 1px solid #deddd6;
-    }
-
-    a.tag-link {
-      color: var(--secondary-text);
-      background: #ffffff;
-      border: 1px solid var(--line-strong);
-      text-decoration: none;
-    }
-
-    a.tag-link:hover {
-      background: var(--c-ink-green);
-      border-color: var(--c-ink-green);
-      color: #ffffff;
-      text-decoration: none;
-    }
-
-    /* Research Projects */
-    .proj-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .proj-item {
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .proj-item:last-child {
-      padding-bottom: 0;
-      border-bottom: none;
-    }
-
-    .proj-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 6px;
-    }
-
-    .proj-title {
-      font-weight: 700;
-      font-size: 0.98rem;
-      color: var(--primary-text);
-      line-height: 1.4;
-    }
-
-    .metric {
-      color: var(--c-ink-green);
-      font-weight: 600;
-    }
-
-    /* Honors */
-    .honor-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .honor-list li {
-      display: grid;
-      grid-template-columns: 54px minmax(0, 1fr);
-      gap: 10px;
-      align-items: baseline;
-      margin-bottom: 5px;
-    }
-
-    .honor-list strong {
-      color: var(--primary-text);
-    }
-
-    .honor-note {
-      color: var(--muted-text);
-    }
-
-    .cv-footer {
-      margin-top: 12px;
-      padding: 18px 0 12px;
-      border-top: 1px solid var(--line);
-      font-size: 0.84rem;
-      color: var(--muted-text);
+    .pdf-fallback {
+      margin: auto;
+      padding: 32px 24px;
       text-align: center;
+      max-width: 360px;
     }
 
-    @media (max-width: 680px) {
-      .cv-nav-wrap {
-        width: 100%;
-      }
-
-      .cv-nav {
-        padding: 6px 14px;
-      }
-
-      .edu-row,
-      .proj-head {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 3px;
-      }
-
-      .edu-meta {
-        align-items: flex-start;
-        text-align: left;
-        padding-left: 50px;
-      }
-
-      .honor-list li {
-        grid-template-columns: 1fr;
-        gap: 0;
-        margin-bottom: 8px;
-      }
+    .pdf-fallback p {
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.55;
     }
 
-    @media print {
-      .cv-nav-wrap,
-      .cv-footer {
-        display: none;
+    .fallback-btn {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .fallback-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    @media (max-width: 600px) {
+      .viewer-shell {
+        padding: 8px 8px 10px;
+        gap: 8px;
       }
 
-      body {
-        background: #ffffff;
-        font-size: 13px;
-      }
-
-      .cv-container {
-        width: 100%;
-        max-width: none;
-        padding-top: 0;
-        margin: 0;
+      .control-pill {
+        padding: 5px 13px;
+        gap: 10px;
+        font-size: 0.84rem;
       }
     }
   </style>
 </head>
 <body>
-  <div class="cv-nav-wrap">
-    <nav class="cv-nav" aria-label="CV Navigation">
-      <a href="../" class="cv-back">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
-        <span id="back-label">Homepage</span>
+  <div class="viewer-shell">
+    <nav class="control-pill" aria-label="CV controls">
+      <a href="../" class="pill-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        <span id="back-text">Home</span>
       </a>
-      <div class="cv-controls">
-        <div class="lang-switch" role="tablist" aria-label="Language switch">
-          <button type="button" class="lang-btn is-active" data-lang="en" role="tab" aria-selected="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="zh" role="tab" aria-selected="false">中文</button>
-        </div>
-        <a id="pdf-download-link" class="btn-link btn-link-primary" href="../files/Youxin_Zhu_CV_EN.pdf" target="_blank" rel="noopener">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          <span id="pdf-label">Download PDF</span>
-        </a>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="lang-toggle" role="tablist" aria-label="CV language">
+        <button type="button" class="lang-btn is-active" data-lang="en" role="tab" aria-selected="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh" role="tab" aria-selected="false">中文</button>
       </div>
+      <span class="divider" aria-hidden="true"></span>
+      <a id="download-link" class="pill-link pill-link-accent" href="../files/Youxin_Zhu_CV_EN.pdf" download="Youxin_Zhu_CV_EN.pdf">
+        <span id="download-text">Download</span>
+      </a>
     </nav>
+
+    <div class="pdf-stage" id="pdf-stage"></div>
   </div>
-
-  <main class="cv-container">
-    <!-- ==================== ENGLISH CV ==================== -->
-    <article id="cv-en" class="cv-view" lang="en">
-      <header class="cv-header">
-        <h1 class="cv-name">Youxin Zhu <span class="cv-name-sub">朱佑鑫</span></h1>
-        <p class="cv-subtitle">M.Sc. Student · Dept. of Statistics and Data Science, Southern University of Science and Technology (SUSTech)</p>
-        <div class="cv-links">
-          <a class="btn-link" href="mailto:12532246@mail.sustech.edu.cn" data-copy-email="12532246@mail.sustech.edu.cn" title="12532246@mail.sustech.edu.cn (click to copy)">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            <span class="btn-label">12532246@mail.sustech.edu.cn</span>
-          </a>
-          <a class="btn-link" href="https://scholar.google.com/citations?user=bBUKiZIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-          <a class="btn-link" href="https://github.com/youxin01" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn-link" href="https://openreview.net/profile?id=~Youxin_Zhu1" target="_blank" rel="noopener noreferrer">OpenReview</a>
-        </div>
-      </header>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">Education</h2>
-        <div class="edu-list">
-          <div class="edu-row">
-            <div class="edu-main">
-              <img class="edu-logo" src="../images/logo-sustech.webp" alt="SUSTech logo" width="38" height="38" decoding="async">
-              <div>
-                <div class="edu-school">Southern University of Science and Technology (SUSTech)</div>
-                <div class="edu-detail">M.Sc. in Mathematics, Department of Statistics and Data Science</div>
-              </div>
-            </div>
-            <div class="edu-meta">
-              <span class="mono-date">Sep 2025 – Jun 2028 (Expected)</span>
-              <span class="edu-extra">Advisor: Prof. <a href="https://ghchen.me/" target="_blank" rel="noopener noreferrer">Guanhua Chen</a></span>
-            </div>
-          </div>
-          <div class="edu-row">
-            <div class="edu-main">
-              <img class="edu-logo" src="../images/logo-sustech.webp" alt="SUSTech logo" width="38" height="38" decoding="async">
-              <div>
-                <div class="edu-school">Southern University of Science and Technology (SUSTech)</div>
-                <div class="edu-detail">B.Sc. in Data Science and Big Data Technology</div>
-              </div>
-            </div>
-            <div class="edu-meta">
-              <span class="mono-date">Sep 2021 – Jun 2025</span>
-              <span class="edu-extra">GPA: 3.71 / 4.0</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">Research Interests</h2>
-        <ul class="cv-list">
-          <li><strong>Agent Evaluation:</strong> Trajectory-level process evaluation and verifiable benchmarks for multi-turn tool-using agents.</li>
-          <li><strong>Agentic Learning:</strong> Process reward modeling and fine-grained credit assignment under sparse, delayed multi-turn feedback.</li>
-        </ul>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">Selected Manuscripts</h2>
-        <div class="pub-list">
-          <div class="pub-item">
-            <span class="pub-idx">[1]</span>
-            <div>
-              <div class="pub-title">TrajRewardBench: Do Models Know a Good Agent Trajectory When They See One? <span class="tag tag-prep">Working Paper</span></div>
-              <div class="pub-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Peng Lai<sup>*</sup>, Guanhua Chen</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-idx">[2]</span>
-            <div>
-              <div class="pub-title"><a href="https://arxiv.org/abs/2606.22977" target="_blank" rel="noopener noreferrer">StatABench: Dataset and Framework for Evaluating Statistical Analysis Capabilities of LLMs</a> <span class="tag tag-review">Under Review</span><a class="tag tag-link" href="https://arxiv.org/abs/2606.22977" target="_blank" rel="noopener noreferrer">arXiv:2606.22977</a></div>
-              <div class="pub-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Yixuan Ding<sup>*</sup>, Peng Lai, Longyue Wang, Bingyi Jing, Guanhua Chen</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-idx">[3]</span>
-            <div>
-              <div class="pub-title">From Reward Models to Reward Systems for Evolving LLM Agents <span class="tag tag-prep">Working Paper</span></div>
-              <div class="pub-authors">Peng Lai, <strong>Youxin Zhu</strong>, Jianjie Zheng, Zhiwen Ruan, Lei Yang, Yun Chen, Yichao Du, Longyue Wang, Zeming Liu, Jian Yang, Guanbin Li, Ming Zhou, Yang Liu, Guanhua Chen</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-idx">[4]</span>
-            <div>
-              <div class="pub-title">Output-Space LoRA Initialization Before Quantization for Fine-Tuning Quantized LLMs <span class="tag tag-review">Under Review</span></div>
-              <div class="pub-authors">Boya Xiong<sup>*</sup>, <strong>Youxin Zhu<sup>*</sup></strong>, Fei Yu, Shuguang Ma, Zhaoqian Dai, Zeguan Xiao, Yun Chen, Guanhua Chen</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">Research Projects</h2>
-        <div class="proj-list">
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">TrajRewardBench: Pointwise Trajectory Evaluation for Tool-Using Agents</div>
-              <span class="mono-date">Oct 2026 – Present</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>Innovation:</strong> Addressing the lack of objective rankings for standalone trajectory scoring, proposed a vote-free <strong>counterfactual chain</strong> scheme—injecting defects across <span class="metric">15</span> error types along shared prefixes of verified rollouts and restoring checkpoints to complete live multi-turn rollouts.</li>
-              <li><strong>Contribution:</strong> Built the checkpoint-replay and code/blind-critic validation pipeline across &tau;&sup2;-bench, VitaBench, and STATE-Bench (<span class="metric">9,400</span> cleaned pairs; <span class="metric">2,880-pair / 4,464-trace</span> main suite, <span class="metric">91.1%</span> human agreement, &kappa; = 0.82), evaluating <span class="metric">2</span> scalar RMs and <span class="metric">11</span> frontier LLM judges.</li>
-              <li><strong>Impact:</strong> Standalone ranking accuracy peaks at <span class="metric">67.2%</span> with no gain from automated rubrics; scalar RMs frequently invert rankings (<span class="metric">48.9%</span> anchor recovery vs. <span class="metric">71.0%–74.7%</span> for top reasoning judges), while generative judges drop <span class="metric">24–28 points</span> without length/outcome cues.</li>
-            </ul>
-          </div>
-
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">StatABench: Dual-Track Statistical Tool Execution &amp; Reporting Benchmark</div>
-              <span class="mono-date">Sep 2025 – Jan 2026</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>Innovation &amp; Work:</strong> To evaluate real-world statistical analysis beyond text-only QA or isolated code, built two complementary tracks: <strong>Stat-Closed</strong> (<span class="metric">1,147</span> problems across <span class="metric">18</span> topics, developing <strong>SAToolKit</strong>'s <span class="metric">35</span> MCP-callable functions to test tool-grounded solving) and <strong>Stat-Open</strong> (<span class="metric">54</span> real competition/paper dataset tasks with expert-aligned rubrics for end-to-end modeling reports).</li>
-              <li><strong>Impact:</strong> Benchmarked <span class="metric">11</span> frontier LLMs and data-science agents: overall closed accuracy peaked at <span class="metric">72.54%</span> while multi-agent orchestration lifted practical tool tasks from <span class="metric">55.00%</span> to <span class="metric">80.20%</span>; open reports peaked at <span class="metric">62.64/100</span> and <span class="metric">42.00/100</span> on competition and paper tasks, exposing gaps across theory, tool use, and end-to-end analysis.</li>
-            </ul>
-          </div>
-
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">Modular &amp; Self-Evolving Reward Systems for LLM Agents</div>
-              <span class="mono-date">Oct 2026 – Present</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>Innovation:</strong> Because monolithic static rewards suffer from hacking, drift, and opaque stage failures as agents evolve, decomposed agent rewards into <strong>specification, evidence, judgment, and reward mapping</strong> (first three shared across RL and non-parametric updates) with an <strong>anchored adaptation loop</strong> to prevent coupled policy–reward drift.</li>
-              <li><strong>Impact:</strong> Mapped a four-level autonomy ladder and external authority boundaries for self-supplied reward evolution (RSI), and audited existing reward methods and benchmarks to surface critical gaps in <strong>live environment state evidence</strong> and <strong>independent online gating</strong>.</li>
-            </ul>
-          </div>
-
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">OPQ: Output-Space LoRA Initialization for Extreme Low-Bit Quantized LLMs</div>
-              <span class="mono-date">Dec 2025 – Mar 2026</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>Innovation &amp; Work:</strong> To mitigate severe <strong>2-bit</strong> QLoRA distortion and unify fragmented initializer designs, organized SVD initializers by <strong>reconstruction space (weight vs. layer-output)</strong> and <strong>pipeline order</strong>; showed that under anisotropic activations, <strong>allocating principal layer-output directions to full-precision LoRA before quantization</strong> eases residual quantization, designing and implementing closed-form <strong>OPQ</strong> and gradient-refined <strong>OPQ+ApiQ</strong>.</li>
-              <li><strong>Impact:</strong> On <strong>2-bit Llama-3-8B</strong> and <strong>Qwen2.5-7B</strong> math and instruction fine-tuning, <strong>OPQ</strong> led all closed-form SVD baselines (<span class="metric">+2.0 to +2.9 points</span> over the best baseline), while <strong>OPQ+ApiQ</strong> achieved top overall accuracy and cut output reconstruction error from <span class="metric">9.60%</span> to <span class="metric">3.77%</span>.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">Honors &amp; Awards</h2>
-        <ul class="honor-list">
-          <li><span class="mono-date">2026</span><span><strong>Graduate Academic Scholarship, Special Class</strong><span class="honor-note">, SUSTech (Top 20%)</span></span></li>
-          <li><span class="mono-date">2024</span><span><strong>Second Class Merit Student Scholarship</strong><span class="honor-note">, SUSTech</span></span></li>
-          <li><span class="mono-date">2023</span><span><strong>Second Prize, CCF Computational Economics: Bojin Quantitative Model Challenge</strong><span class="honor-note">, 7th Nationwide, Team Lead</span></span></li>
-        </ul>
-      </section>
-    </article>
-
-    <!-- ==================== CHINESE CV ==================== -->
-    <article id="cv-zh" class="cv-view" lang="zh-CN" hidden>
-      <header class="cv-header">
-        <h1 class="cv-name">朱佑鑫 <span class="cv-name-sub">Youxin Zhu</span></h1>
-        <p class="cv-subtitle">硕士研究生 · 南方科技大学 · 统计与数据科学系</p>
-        <div class="cv-links">
-          <a class="btn-link" href="mailto:12532246@mail.sustech.edu.cn" data-copy-email="12532246@mail.sustech.edu.cn" title="点击复制邮箱：12532246@mail.sustech.edu.cn">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            <span class="btn-label">12532246@mail.sustech.edu.cn</span>
-          </a>
-          <a class="btn-link" href="https://scholar.google.com/citations?user=bBUKiZIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-          <a class="btn-link" href="https://github.com/youxin01" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn-link" href="https://openreview.net/profile?id=~Youxin_Zhu1" target="_blank" rel="noopener noreferrer">OpenReview</a>
-        </div>
-      </header>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">教育背景</h2>
-        <div class="edu-list">
-          <div class="edu-row">
-            <div class="edu-main">
-              <img class="edu-logo" src="../images/logo-sustech.webp" alt="南方科技大学校徽" width="38" height="38" decoding="async">
-              <div>
-                <div class="edu-school">南方科技大学 (SUSTech)</div>
-                <div class="edu-detail">数学硕士研究生，统计与数据科学系</div>
-              </div>
-            </div>
-            <div class="edu-meta">
-              <span class="mono-date">2025.09 – 2028.06（预计）</span>
-              <span class="edu-extra">导师：<a href="https://ghchen.me/" target="_blank" rel="noopener noreferrer">陈冠华教授</a></span>
-            </div>
-          </div>
-          <div class="edu-row">
-            <div class="edu-main">
-              <img class="edu-logo" src="../images/logo-sustech.webp" alt="南方科技大学校徽" width="38" height="38" decoding="async">
-              <div>
-                <div class="edu-school">南方科技大学 (SUSTech)</div>
-                <div class="edu-detail">理学学士，数据科学与大数据技术</div>
-              </div>
-            </div>
-            <div class="edu-meta">
-              <span class="mono-date">2021.09 – 2025.06</span>
-              <span class="edu-extra">GPA: 3.71 / 4.0</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">研究方向</h2>
-        <ul class="cv-list">
-          <li><strong>智能体评测 (Agent Evaluation)：</strong>多轮工具交互智能体的轨迹级过程评测与可验证基准构建。</li>
-          <li><strong>智能体学习 (Agentic Learning)：</strong>长程多轮交互中稀疏与延迟反馈下的过程奖励建模及细粒度信用分配。</li>
-        </ul>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">学术论文</h2>
-        <div class="pub-list">
-          <div class="pub-item">
-            <span class="pub-idx">[1]</span>
-            <div>
-              <div class="pub-title">TrajRewardBench: Do Models Know a Good Agent Trajectory When They See One? <span class="tag tag-prep">在研论文</span></div>
-              <div class="pub-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Peng Lai<sup>*</sup>, Guanhua Chen</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-idx">[2]</span>
-            <div>
-              <div class="pub-title"><a href="https://arxiv.org/abs/2606.22977" target="_blank" rel="noopener noreferrer">StatABench: Dataset and Framework for Evaluating Statistical Analysis Capabilities of LLMs</a> <span class="tag tag-review">在投</span><a class="tag tag-link" href="https://arxiv.org/abs/2606.22977" target="_blank" rel="noopener noreferrer">arXiv:2606.22977</a></div>
-              <div class="pub-authors"><strong>Youxin Zhu<sup>*</sup></strong>, Yixuan Ding<sup>*</sup>, Peng Lai, Longyue Wang, Bingyi Jing, Guanhua Chen</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-idx">[3]</span>
-            <div>
-              <div class="pub-title">From Reward Models to Reward Systems for Evolving LLM Agents <span class="tag tag-prep">在研论文</span></div>
-              <div class="pub-authors">Peng Lai, <strong>Youxin Zhu</strong>, Jianjie Zheng, Zhiwen Ruan, Lei Yang, Yun Chen, Yichao Du, Longyue Wang, Zeming Liu, Jian Yang, Guanbin Li, Ming Zhou, Yang Liu, Guanhua Chen</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-idx">[4]</span>
-            <div>
-              <div class="pub-title">Output-Space LoRA Initialization Before Quantization for Fine-Tuning Quantized LLMs <span class="tag tag-review">在投</span></div>
-              <div class="pub-authors">Boya Xiong<sup>*</sup>, <strong>Youxin Zhu<sup>*</sup></strong>, Fei Yu, Shuguang Ma, Zhaoqian Dai, Zeguan Xiao, Yun Chen, Guanhua Chen</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">科研项目</h2>
-        <div class="proj-list">
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">TrajRewardBench：多轮工具交互智能体的轨迹级独立评分基准</div>
-              <span class="mono-date">2026.10 – 至今</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>核心创新：</strong>针对单轨迹独立打分缺乏客观排序真值的问题，提出免模型投票的<strong>反事实轨迹链</strong>方案：从通过校验的轨迹出发，在共享前缀上逐步注入覆盖 <span class="metric">15 类</span>过程错误的缺陷，并通过环境断点恢复跑完真实多轮交互以构造严格质量序。</li>
-              <li><strong>工作内容：</strong>搭建跨 &tau;&sup2;-bench、VitaBench、STATE-Bench 的断点重放与代码/盲审双重校验管线，构建 <span class="metric">9,400 组</span>清洗轨迹对与 <span class="metric">2,880 对（4,464 条）</span>主评测集（人工一致率 <span class="metric">91.1%</span>，&kappa; = 0.82），完成 <span class="metric">2 个</span>标量奖励模型与 <span class="metric">11 个</span>前沿生成式大模型的评测。</li>
-              <li><strong>实际效果：</strong>揭示独立打分的排序准确率上限仅 <span class="metric">67.2%</span> 且自动领域 Rubric 未能提升上限；标量 RM 频繁排序倒挂（多步链最优召回仅 <span class="metric">48.9%</span>，顶尖推理 Judge 达 <span class="metric">71.0%–74.7%</span>），生成式 Judge 剥离长度与结果线索后骤降 <span class="metric">24–28 个百分点</span>。</li>
-            </ul>
-          </div>
-
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">StatABench：大模型复杂统计分析与工具调用双轨评测框架</div>
-              <span class="mono-date">2025.09 – 2026.01</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>创新与工作：</strong>为检验大模型的真实统计分析能力，突破既有基准局限于纯文本问答或孤立写代码的割裂评测，设计互补双轨——<strong>Stat-Closed</strong>（<span class="metric">18 类</span>主题 <span class="metric">1,147 题</span>，开发含 <span class="metric">35 个</span>统计函数的工具库 <strong>SAToolKit</strong> 并基于 MCP 评测工具定量求解）与 <strong>Stat-Open</strong>（<span class="metric">54 个</span>竞赛及论文真实数据任务，配合专家对齐多维 Rubric 评测端到端建模报告）。</li>
-              <li><strong>实际效果：</strong>评测 <span class="metric">11 个</span>前沿大模型与多类数据分析 Agent，发现闭式总分最高 <span class="metric">72.54%</span>，工具实操子集经多智能体编排可由 <span class="metric">55.00%</span> 提升至 <span class="metric">80.20%</span>；开放报告在竞赛与论文任务上最高仅 <span class="metric">62.64/100</span> 与 <span class="metric">42.00/100</span>，揭示理论推理、工具实操与端到端方法决策间的断层。</li>
-            </ul>
-          </div>
-
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">面向持续演化智能体的模块化奖励系统研究</div>
-              <span class="mono-date">2026.10 – 至今</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>核心创新：</strong>针对静态单一奖励在智能体演化中易受奖励投机与分布漂移影响且黑盒打分难定位失效环节的问题，将其解耦为<strong>标准定义、证据获取、结果评判与奖励映射</strong>四模块（前三者跨 RL 与非参数迭代复用），并提出防协同漂移的<strong>外部锚定更新循环</strong>。</li>
-              <li><strong>研究产出：</strong>划定智能体自主奖励演化（RSI）的四级自主阶梯与外部权限边界（明确验收基准与修改权限须留在智能体外部），并通过梳理现有奖励方法与基准，定位出<strong>动态环境状态取证</strong>与<strong>在线独立验收</strong>两大核心空白。</li>
-            </ul>
-          </div>
-
-          <div class="proj-item">
-            <div class="proj-head">
-              <div class="proj-title">OPQ：极低比特量化大模型的输出空间 LoRA 初始化方法</div>
-              <span class="mono-date">2025.12 – 2026.03</span>
-            </div>
-            <ul class="cv-list">
-              <li><strong>创新与工作：</strong>针对 <strong>2-bit</strong> QLoRA 量化失真严重且既有初始化缺乏统一准则的问题，从<strong>重构空间（权重 vs. 层输出）</strong>与<strong>处理顺序（先量化 vs. 先初始化）</strong>建立统一分析框架；指出非各向同性激活下，<strong>量化前先将层输出主方向存入全精度 LoRA 分支</strong>可保留关键激活特征并降低残差量化难度，据此提出并实现闭式初始化 <strong>OPQ</strong> 及结合梯度优化的 <strong>OPQ+ApiQ</strong>。</li>
-              <li><strong>实际效果：</strong>在 <strong>Llama-3-8B</strong> 与 <strong>Qwen2.5-7B</strong> 的 <strong>2-bit</strong> 数学推理与指令遵循微调中，<strong>OPQ</strong> 取得所有闭式 SVD 初始化最优均分（超最强闭式基线 <span class="metric">2.0–2.9 分</span>），<strong>OPQ+ApiQ</strong> 获整体最优并将层输出重构误差由 <span class="metric">9.60%</span> 降至 <span class="metric">3.77%</span>。</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2 class="cv-section-title">荣誉奖项</h2>
-        <ul class="honor-list">
-          <li><span class="mono-date">2026</span><span><strong>南方科技大学研究生特等学业奖学金</strong><span class="honor-note">（专业前 20%）</span></span></li>
-          <li><span class="mono-date">2024</span><span><strong>南方科技大学二等优秀学生奖学金</strong><span class="honor-note">（本科综合奖学金）</span></span></li>
-          <li><span class="mono-date">2023</span><span><strong>CCF 计算经济学·博金量化模型挑战赛 二等奖</strong><span class="honor-note">（全国第 7 名，担任组长）</span></span></li>
-        </ul>
-      </section>
-    </article>
-
-    <footer class="cv-footer">&copy; 2026 Youxin Zhu &middot; Last updated: Dec 2026</footer>
-  </main>
 
   <script>
     (function () {
-      const views = {
-        en: document.getElementById("cv-en"),
-        zh: document.getElementById("cv-zh"),
-      };
+      const stage = document.getElementById("pdf-stage");
       const buttons = Array.from(document.querySelectorAll(".lang-btn"));
-      const pdfLink = document.getElementById("pdf-download-link");
-      const pdfLabel = document.getElementById("pdf-label");
-      const backLabel = document.getElementById("back-label");
+      const downloadLink = document.getElementById("download-link");
+      const downloadText = document.getElementById("download-text");
+      const backText = document.getElementById("back-text");
 
-      const config = {
+      const files = {
         en: {
           htmlLang: "en",
           title: "CV — Youxin Zhu (朱佑鑫)",
-          back: "Homepage",
-          pdfHref: "../files/Youxin_Zhu_CV_EN.pdf",
-          pdfText: "Download PDF",
+          url: "../files/Youxin_Zhu_CV_EN.pdf",
+          filename: "Youxin_Zhu_CV_EN.pdf",
+          back: "Home",
+          download: "Download PDF",
+          fallbackMsg: "Your browser does not display embedded PDFs inline.",
+          fallbackBtn: "Open English CV (PDF)",
         },
         zh: {
           htmlLang: "zh-CN",
-          title: "个人简历 — 朱佑鑫 (Youxin Zhu)",
-          back: "返回主页",
-          pdfHref: "../files/Youxin_Zhu_CV_ZH.pdf",
-          pdfText: "下载 PDF",
+          title: "简历 — 朱佑鑫 (Youxin Zhu)",
+          url: "../files/Youxin_Zhu_CV_ZH.pdf",
+          filename: "Youxin_Zhu_CV_ZH.pdf",
+          back: "主页",
+          download: "下载 PDF",
+          fallbackMsg: "当前浏览器不支持内嵌预览 PDF，可点击下方直接打开。",
+          fallbackBtn: "直接打开中文简历 (PDF)",
         },
       };
 
+      let currentLang = null;
+
+      function renderPdf(cfg) {
+        stage.innerHTML = "";
+        const obj = document.createElement("object");
+        obj.className = "pdf-object";
+        obj.type = "application/pdf";
+        obj.data = cfg.url + "#view=FitH&toolbar=0&navpanes=0";
+
+        const fb = document.createElement("div");
+        fb.className = "pdf-fallback";
+        const p = document.createElement("p");
+        p.textContent = cfg.fallbackMsg;
+        const a = document.createElement("a");
+        a.className = "fallback-btn";
+        a.href = cfg.url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = cfg.fallbackBtn;
+        fb.appendChild(p);
+        fb.appendChild(a);
+        obj.appendChild(fb);
+
+        stage.appendChild(obj);
+      }
+
       function setLang(lang, updateHash) {
         const target = lang === "zh" ? "zh" : "en";
-        const cfg = config[target];
-        views.en.hidden = target !== "en";
-        views.zh.hidden = target !== "zh";
+        if (target === currentLang) return;
+        currentLang = target;
+        const cfg = files[target];
+
         document.documentElement.lang = cfg.htmlLang;
         document.title = cfg.title;
-        backLabel.textContent = cfg.back;
-        pdfLink.setAttribute("href", cfg.pdfHref);
-        pdfLabel.textContent = cfg.pdfText;
+        backText.textContent = cfg.back;
+        downloadLink.href = cfg.url;
+        downloadLink.setAttribute("download", cfg.filename);
+        downloadText.textContent = cfg.download;
 
         buttons.forEach((btn) => {
           const active = btn.dataset.lang === target;
           btn.classList.toggle("is-active", active);
           btn.setAttribute("aria-selected", active ? "true" : "false");
         });
+
+        renderPdf(cfg);
 
         try {
           localStorage.setItem("cv-lang", target);
@@ -1013,32 +318,6 @@
       window.addEventListener("hashchange", () => {
         const hash = window.location.hash.replace("#", "").toLowerCase();
         if (hash === "zh" || hash === "en") setLang(hash, false);
-      });
-
-      document.querySelectorAll("[data-copy-email]").forEach((link) => {
-        if (!navigator.clipboard) return;
-        const email = link.dataset.copyEmail;
-        const label = link.querySelector(".btn-label");
-        const defaultText = label ? label.textContent : "";
-        let timer = null;
-
-        link.addEventListener("click", async (e) => {
-          try {
-            e.preventDefault();
-            await navigator.clipboard.writeText(email);
-            link.classList.add("is-copied");
-            if (label) {
-              label.textContent = document.documentElement.lang === "zh-CN" ? "已复制邮箱" : "Copied!";
-            }
-            clearTimeout(timer);
-            timer = setTimeout(() => {
-              link.classList.remove("is-copied");
-              if (label) label.textContent = defaultText;
-            }, 1500);
-          } catch (err) {
-            window.location.href = link.href;
-          }
-        });
       });
 
       setLang(detectInitialLang(), false);
